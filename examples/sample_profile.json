@@ -1,0 +1,27 @@
+{
+  "record_id": "CEN-32569",
+  "features": {
+    "education_num": 15.0,
+    "hours_per_week": 32.0,
+    "capital_gain_log": 8.0404,
+    "capital_loss_log": 0.0,
+    "has_cap_gain": 1.0,
+    "has_cap_loss": 0.0,
+    "cap_gain_capped_99999": 0.0,
+    "workclass_missing": 0.0,
+    "occ_missing": 0.0,
+    "work_private": 0.0,
+    "work_gov": 0.0,
+    "work_self_emp": 1.0,
+    "occ_exec_mgr": 0.0,
+    "occ_prof_spec": 1.0,
+    "occ_sales_tech": 0.0,
+    "occ_craft_trans": 0.0,
+    "occ_service_clean": 0.0,
+    "occ_admin_clerical": 0.0,
+    "edu_bachelors_plus": 1.0,
+    "edu_grad_prof": 1.0,
+    "overtime_gt40": 0.0,
+    "part_time_lt35": 1.0
+  }
+}
